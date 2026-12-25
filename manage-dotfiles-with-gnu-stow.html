@@ -43,7 +43,7 @@
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/poole.css" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/hyde.css" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/syntax.css" />
-	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/style.css?v=2027b" />
+	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/style.css?v=2027c" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/fork-awesome.min.css" />
 
 	<!-- Feeds -->
@@ -52,13 +52,13 @@
 
 	<!-- Analytics -->
 <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-177774-1"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L604VWR6YF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', 'UA-177774-1');
+  gtag('config', 'G-L604VWR6YF');
 </script>
 </head>
 
@@ -148,51 +148,54 @@ brew<span class="w"> </span>install<span class="w"> </span>stow
 <p>ZSH config lives at <code>~/.zshrc</code>. Here's the move:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/dotfiles
 
-<span class="c1"># Move your existing config in</span>
-mv<span class="w"> </span>~/.zshrc<span class="w"> </span>.
+<span class="c1"># Make a package for ZSH and move your existing config in</span>
+mkdir<span class="w"> </span>zsh
+mv<span class="w"> </span>~/.zshrc<span class="w"> </span>zsh/
 
 <span class="c1"># Stow it</span>
 stow<span class="w"> </span>zsh
 </code></pre></div>
 
-<p>Stow creates a symlink: <code>~/.zshrc → ~/dotfiles/.zshrc</code>. You edit the file in either location — it's the same file.</p>
+<p>Stow creates a symlink: <code>~/.zshrc → ~/dotfiles/zsh/.zshrc</code>. You edit the file in either location — it's the same file.</p>
 <p>Got more ZSH files? Throw them in:</p>
-<div class="highlight"><pre><span></span><code>mv<span class="w"> </span>~/.zsh_aliases<span class="w"> </span>.
-mv<span class="w"> </span>~/.zsh_functions<span class="w"> </span>.
-stow<span class="w"> </span>-R<span class="w">    </span><span class="c1"># Restow to pick up new files</span>
+<div class="highlight"><pre><span></span><code>mv<span class="w"> </span>~/.zsh_aliases<span class="w"> </span>zsh/
+mv<span class="w"> </span>~/.zsh_functions<span class="w"> </span>zsh/
+stow<span class="w"> </span>-R<span class="w"> </span>zsh<span class="w">    </span><span class="c1"># Restow to pick up new files</span>
 </code></pre></div>
 
 <p>Your package now looks like:</p>
 <div class="highlight"><pre><span></span><code>~/dotfiles/
-├── .zshrc
-├── .zsh_aliases
-└── .zsh_functions
+└── zsh/
+    ├── .zshrc
+    ├── .zsh_aliases
+    └── .zsh_functions
 </code></pre></div>
 
 <h2>Stowing OpenCode</h2>
 <p>Editors like OpenCode keep config under <code>~/.config/opencode/</code>. The key here is mirroring the directory structure inside your package:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/dotfiles
-mkdir<span class="w"> </span>-p<span class="w"> </span>opencode/.config/opencode
+mkdir<span class="w"> </span>-p<span class="w"> </span>opencode/.config
 
-mv<span class="w"> </span>~/.config/opencode/*<span class="w"> </span>opencode/.config/opencode/
+mv<span class="w"> </span>~/.config/opencode<span class="w"> </span>opencode/.config/
 
 stow<span class="w"> </span>opencode
 </code></pre></div>
 
 <p>Now <code>~/.config/opencode</code> is a symlink pointing into your dotfiles. Your settings, keybindings — all tracked:</p>
-<div class="highlight"><pre><span></span><code><span class="o">~/</span><span class="nx">dotfiles</span><span class="o">/</span>
-<span class="err">└──</span><span class="w"> </span><span class="p">.</span><span class="nx">config</span><span class="o">/</span>
-<span class="w">  </span><span class="err">└──</span><span class="w"> </span><span class="nx">opencode</span><span class="o">/</span>
-<span class="w">    </span><span class="err">├──</span><span class="w"> </span><span class="nx">opencode</span><span class="p">.</span><span class="nx">jsonc</span>
-<span class="w">    </span><span class="err">├──</span><span class="w"> </span><span class="kn">package</span><span class="p">.</span><span class="nx">json</span>
-<span class="w">    </span><span class="err">└──</span><span class="w"> </span><span class="nx">skills</span>
+<div class="highlight"><pre><span></span><code>~/dotfiles/
+└── opencode/
+    └── .config/
+        └── opencode/
+            ├── opencode.jsonc
+            ├── package.json
+            └── skills
 </code></pre></div>
 
 <p>Same pattern works for any app that stores config under <code>~/.config/</code> — Yazi, Newsboat, whatever you use. Create the package, mirror the path, stow it.</p>
 <h2>Version control with Git</h2>
 <p>This is where Stow really earns its keep. Your entire <code>~/dotfiles</code> folder is just a regular directory — perfect for Git.</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/dotfiles
-git<span class="w"> </span>init
+git<span class="w"> </span>init<span class="w"> </span>-b<span class="w"> </span>main
 git<span class="w"> </span>add<span class="w"> </span>.
 git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;init&quot;</span>
 
@@ -201,11 +204,11 @@ git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span
 </code></pre></div>
 
 <p>Add a <code>.gitignore</code> to keep things clean:</p>
-<div class="highlight"><pre><span></span><code><span class="na">.DS_Store</span>
-<span class="err">*</span><span class="na">.swp</span>
-<span class="err">*~</span>
-<span class="err">*</span><span class="na">.db</span>
-<span class="err">*</span><span class="na">.lock</span>
+<div class="highlight"><pre><span></span><code>.DS_Store
+*.swp
+*~
+*.db
+*.lock
 </code></pre></div>
 
 <p>Day-to-day, the flow is dead simple — edit a config, commit, push:</p>
@@ -215,7 +218,7 @@ git<span class="w"> </span>push
 </code></pre></div>
 
 <h2>Setting up a new machine</h2>
-<p>This is the killer feature. Fresh system? Five commands:</p>
+<p>This is the killer feature. Fresh system? Four commands:</p>
 <div class="highlight"><pre><span></span><code>brew<span class="w"> </span>install<span class="w"> </span>stow
 git<span class="w"> </span>clone<span class="w"> </span>git@github.com:rvibek/dotfiles.git<span class="w"> </span>~/dotfiles
 <span class="nb">cd</span><span class="w"> </span>~/dotfiles
@@ -242,7 +245,7 @@ stow<span class="w"> </span>-R<span class="w"> </span>zsh
 	<span class="post-footer">
 		<h4 class="post-footer-heading">Written By</h4>
 		<a href="./authors.html" class="post-author-name">Vibek Raj Maurya</a>
-		<span class="post-author-bio"> Data analyst & AI ethusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography. </span>
+		<span class="post-author-bio"> Data analyst & AI enthusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography. </span>
 	</span>
 
 
@@ -255,10 +258,5 @@ stow<span class="w"> </span>-R<span class="w"> </span>zsh
 	</div>
 
 </body>
-	<script
-    src="https://demo.rybbit.io/api/script.js"
-    data-site-id="c4ef70897d03"
-    defer
-></script>
 
 </html>

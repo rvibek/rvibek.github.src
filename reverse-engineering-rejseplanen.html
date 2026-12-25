@@ -43,7 +43,7 @@
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/poole.css" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/hyde.css" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/syntax.css" />
-	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/style.css?v=2027b" />
+	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/style.css?v=2027c" />
 	<link rel="stylesheet" href="https://rvibek.com.np/theme/css/fork-awesome.min.css" />
 
 	<!-- Feeds -->
@@ -52,13 +52,13 @@
 
 	<!-- Analytics -->
 <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-177774-1"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L604VWR6YF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', 'UA-177774-1');
+  gtag('config', 'G-L604VWR6YF');
 </script>
 </head>
 
@@ -120,50 +120,56 @@
 		<div class="post-summary"><p>What powers the live map of trains, metros and buses in Denmark? I took apart the requests behind Rejseplanen, decoded its transport codes, and combined three different APIs into a small tracker that follows a train from station to station.</p></div>
 		<div class="post-meta">
 			<div class="post-meta-by">January 31, 2026<br>Vibek Raj Maurya</div>
-			<div class="post-meta-tags"><a href="https://rvibek.com.np/tag/denmark.html">denmark</a>, <a href="https://rvibek.com.np/tag/rejseplanen.html">rejseplanen</a>, <a href="https://rvibek.com.np/tag/python.html">python</a>, <a href="https://rvibek.com.np/tag/real-time.html">real-time</a>, <a href="https://rvibek.com.np/tag/transit.html">transit</a>, <a href="https://rvibek.com.np/tag/ai.html">ai</a>, <a href="https://rvibek.com.np/tag/data-visualisation.html">data-visualisation</a></div>
+			<div class="post-meta-tags"><a href="https://rvibek.com.np/tag/denmark.html">denmark</a>, <a href="https://rvibek.com.np/tag/rejseplanen.html">rejseplanen</a>, <a href="https://rvibek.com.np/tag/python.html">python</a>, <a href="https://rvibek.com.np/tag/real-time.html">real-time</a>, <a href="https://rvibek.com.np/tag/transit.html">transit</a>, <a href="https://rvibek.com.np/tag/ai.html">ai</a>, <a href="https://rvibek.com.np/tag/data-visualization.html">data-visualization</a></div>
 		</div>
 	</header>
 
 	<p>I have always been fascinated by the real-time visualisations on <a href="https://www.rejseplanen.dk/">rejseplanen.dk</a>. It is really cool to watch trains, metros and buses move around Copenhagen in realtime.</p>
 <p>I wanted to delve in and see what is going on behind this app - and understand how the live map in <a href="https://www.rejseplanen.dk/">rejseplanen.dk</a> worked.</p>
-<p>The project also served as a perfect opportunity to experiment with what the community calls "vibe coding" - using AI (specifically the <a href="https://www.kimi.com/ai-models/kimi-k2-5">kimi k2.5</a> model in <a href="https://opencode.ai/">Opencode</a>. The goal was not just to build a tracker, but to understand the architecture of a complex, real-time transit system.</p>
+<p>The project also served as a perfect opportunity to experiment with what the community calls "vibe coding" - using AI (specifically the <a href="https://www.kimi.com/ai-models/kimi-k2-5">kimi k2.5</a> model in <a href="https://opencode.ai/">Opencode</a>). The goal was not just to build a tracker, but to understand the architecture of a complex, real-time transit system.</p>
 <h2>The Discovery</h2>
 <p>I started simple. I first tested with just one API endpoint. I captured
 the network traffic from <a href="https://www.rejseplanen.dk/">rejseplanen.dk</a> live map and began dissecting the query
 parameters.</p>
 <p>The breakthrough came when I realized the API returns nested arrays, not flat
 JSON. A vehicle entry looks like this:</p>
-<div class="highlight"><pre><span></span><code>[&quot; B&quot;, 12458213, 55664685, &quot;84/49616/18/19/86&quot;, &quot;31&quot;, 16, &quot;1&quot;, &quot;Buddinge
-St.&quot;, [...], ...]
+<div class="highlight"><pre><span></span><code>[&quot; B&quot;, 12458213, 55664685, &quot;84/49616/18/19/86&quot;,
+ &quot;31&quot;, 16, &quot;1&quot;, &quot;Buddinge St.&quot;, [...], ...]
 </code></pre></div>
 
-<p>Each index has meaning:
-- Index 0: Line identifier
-- Index 1-2: X/Y coordinates in a projected coordinate system
-- Index 3: Unique vehicle ID
-- Index 5: Transport category code
-- Index 7: Final destination</p>
+<p>Each index has meaning:</p>
+<ul>
+<li>Index 0: Line identifier</li>
+<li>Index 1-2: X/Y coordinates in a projected coordinate system</li>
+<li>Index 3: Unique vehicle ID</li>
+<li>Index 5: Transport category code</li>
+<li>Index 7: Final destination</li>
+</ul>
 <h2>Deciphering the Transport Codes</h2>
 <p>The real detective work began with the cats parameter. Through a combination of analyzing the web app HTML source code, cross-referencing with live API data, and systematic testing of different category codes, I mapped out the entire transport ecosystem.</p>
-<p>Some key discoveries:
-- 016 = S-train
-- 034 = Metro alternative code
-- 070 = Letbane alternative code
-- 128 = Havnebus/Waterbus
-- 032 = City Bus</p>
+<p>Some key discoveries:</p>
+<ul>
+<li>016 = S-train</li>
+<li>034 = Metro alternative code</li>
+<li>070 = Letbane alternative code</li>
+<li>128 = Havnebus/Waterbus</li>
+<li>032 = City Bus</li>
+</ul>
 <h2>Three API Architecture</h2>
 <p>The limitation became clear: while the vehicle API tells you where something is, it does not tell you the context. Is the train between stations? Which stations are coming up? How far along the route is it?</p>
 <p>So it was time for more digging</p>
 <p><strong>Vehicle API</strong>: Real-time positions, delays, and basic future stops. Returns nested arrays with vehicle coordinates.</p>
 <p><strong>Station API</strong>: All station coordinates and names within a bounding box. Provides the mapping from abstract coordinates to human-readable station names.</p>
 <p><strong>Route Geometry API</strong>: The game-changer. By querying with a specific train_id, this returns the complete route path as ~300 coordinate points, plus station indices showing where each station sits on that path.</p>
-<p><img src="https://res.cloudinary.com/rvibek-com-np/image/upload/v1769889482/reverse_rejseplanen_q8p2zq.png" height="500" /></p>
-<p>And, the next steps
-1. Fetch all stations in Copenhagen area and build coordinate-to-name lookup
-2. Fetch all vehicles to get real-time positions and IDs
-3. For each vehicle, fetch its complete route geometry
-4. Calculate progress by finding nearest coordinate on route path to current position
-5. Determine station context by comparing route index against station indices</p>
+<p><img src="https://res.cloudinary.com/rvibek-com-np/image/upload/v1769889482/reverse_rejseplanen_q8p2zq.png" alt="Terminal output of the tracker, listing two trains with their route progress and stations" /></p>
+<p>And, the next steps:</p>
+<ol>
+<li>Fetch all stations in Copenhagen area and build coordinate-to-name lookup</li>
+<li>Fetch all vehicles to get real-time positions and IDs</li>
+<li>For each vehicle, fetch its complete route geometry</li>
+<li>Calculate progress by finding nearest coordinate on route path to current position</li>
+<li>Determine station context by comparing route index against station indices</li>
+</ol>
 <p>The result shows route progress percentage and station status:</p>
 <div class="highlight"><pre><span></span><code>ROUTE PROGRESS: 17.1%
 Position index: 51/298
@@ -182,7 +188,7 @@ STATIONS ON ROUTE:
 	<span class="post-footer">
 		<h4 class="post-footer-heading">Written By</h4>
 		<a href="./authors.html" class="post-author-name">Vibek Raj Maurya</a>
-		<span class="post-author-bio"> Data analyst & AI ethusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography. </span>
+		<span class="post-author-bio"> Data analyst & AI enthusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography. </span>
 	</span>
 
 
@@ -195,10 +201,5 @@ STATIONS ON ROUTE:
 	</div>
 
 </body>
-	<script
-    src="https://demo.rybbit.io/api/script.js"
-    data-site-id="c4ef70897d03"
-    defer
-></script>
 
 </html>
