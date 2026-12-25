@@ -416,3 +416,20 @@ html {
 [data-theme="dark"] .highlight pre [class^="s"] { color: #b5cf8f; }
 [data-theme="dark"] .highlight pre [class^="k"], [data-theme="dark"] .highlight pre .nt, [data-theme="dark"] .highlight pre .nb { color: #7dbbe8; }
 [data-theme="dark"] .highlight pre [class^="m"] { color: #f0b072; }
+
+/* About page */
+.about .post-title { margin-bottom: 1rem; }
+.about-links { margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.about-links a { display: inline-block; padding: .3rem 0; }
+.about-links .fa { width: 1.9rem; color: var(--muted); }
+
+/* Stands in for embeds whose host no longer exists */
+.embed-gone {
+    margin: 1.5rem 0;
+    padding: 2.5rem 1.5rem;
+    border: 1px dashed var(--line-strong);
+    border-radius: 5px;
+    text-align: center;
+    color: var(--muted);
+    background: var(--fill);
+}

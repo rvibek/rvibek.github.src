@@ -42,30 +42,32 @@ ZSH config lives at `~/.zshrc`. Here's the move:
 ```bash
 cd ~/dotfiles
 
-# Move your existing config in
-mv ~/.zshrc .
+# Make a package for ZSH and move your existing config in
+mkdir zsh
+mv ~/.zshrc zsh/
 
 # Stow it
 stow zsh
 ```
 
-Stow creates a symlink: `~/.zshrc → ~/dotfiles/.zshrc`. You edit the file in either location — it's the same file.
+Stow creates a symlink: `~/.zshrc → ~/dotfiles/zsh/.zshrc`. You edit the file in either location — it's the same file.
 
 Got more ZSH files? Throw them in:
 
 ```bash
-mv ~/.zsh_aliases .
-mv ~/.zsh_functions .
-stow -R    # Restow to pick up new files
+mv ~/.zsh_aliases zsh/
+mv ~/.zsh_functions zsh/
+stow -R zsh    # Restow to pick up new files
 ```
 
 Your package now looks like:
 
-```
+```text
 ~/dotfiles/
-├── .zshrc
-├── .zsh_aliases
-└── .zsh_functions
+└── zsh/
+    ├── .zshrc
+    ├── .zsh_aliases
+    └── .zsh_functions
 ```
 
 ## Stowing OpenCode 
@@ -74,22 +76,23 @@ Editors like OpenCode keep config under `~/.config/opencode/`. The key here is m
 
 ```bash
 cd ~/dotfiles
-mkdir -p opencode/.config/opencode
+mkdir -p opencode/.config
 
-mv ~/.config/opencode/* opencode/.config/opencode/
+mv ~/.config/opencode opencode/.config/
 
 stow opencode
 ```
 
 Now `~/.config/opencode` is a symlink pointing into your dotfiles. Your settings, keybindings — all tracked:
 
-```
+```text
 ~/dotfiles/
-└── .config/
-  └── opencode/
-    ├── opencode.jsonc
-    ├── package.json
-    └── skills
+└── opencode/
+    └── .config/
+        └── opencode/
+            ├── opencode.jsonc
+            ├── package.json
+            └── skills
 ```
 
 Same pattern works for any app that stores config under `~/.config/` — Yazi, Newsboat, whatever you use. Create the package, mirror the path, stow it.
@@ -100,7 +103,7 @@ This is where Stow really earns its keep. Your entire `~/dotfiles` folder is jus
 
 ```bash
 cd ~/dotfiles
-git init
+git init -b main
 git add .
 git commit -m "init"
 
@@ -110,14 +113,12 @@ git push -u origin main
 
 Add a `.gitignore` to keep things clean:
 
-```gitignore
-
+```text
 .DS_Store
 *.swp
 *~
 *.db
 *.lock
-
 ```
 
 Day-to-day, the flow is dead simple — edit a config, commit, push:
@@ -130,7 +131,7 @@ git push
 
 ## Setting up a new machine
 
-This is the killer feature. Fresh system? Five commands:
+This is the killer feature. Fresh system? Four commands:
 
 ```bash
 brew install stow

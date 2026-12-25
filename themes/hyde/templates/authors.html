@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}About | {{ AUTHOR }}{% endblock title %}
+
+{% block content %}
+<div class="post about">
+	<h1 class="post-title">About</h1>
+	<p>{{ BIO }}</p>
+	<ul class="about-links">
+		{% for name, link in SOCIAL %}
+		<li><a href="{{ link }}"><i class="fa fa-{{ 'envelope' if name == 'email' else name }}" aria-hidden="true"></i>{{ {'email': 'Email', 'github': 'GitHub', 'instagram': 'Instagram', 'linkedin': 'LinkedIn'}.get(name, name) }}</a></li>
+		{% endfor %}
+		<li><a href="{{ SITEURL }}/{{ FEED_ALL_ATOM }}"><i class="fa fa-rss" aria-hidden="true"></i>Atom feed (XML)</a></li>
+	</ul>
+</div>
+{% endblock %}

@@ -8,7 +8,7 @@ SITE_TITLE  =  u'rvibek | Vibek Raj Maurya'
 SITESUBTITLE = u'...in the making'
 SITEURL = 'https://rvibek.com.np'
 
-BIO = "Data analyst & AI ethusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography."
+BIO = "Data analyst & AI enthusiast currently based in Copenhagen. Previously lived in Kathmandu, Pokhara, Geneva, Cairo, Nairobi, Hargeisa. Love urban photography."
 
 PATH = 'content'
 THEME = 'themes/hyde'
@@ -22,7 +22,7 @@ PROFILE_IMG_URL = 'https://res.cloudinary.com/rvibek-com-np/image/upload/v148682
 AUTHOR_EMAIL = 'rvibek@gmail.com'
 
 # DISQUS_SITENAME = 'rvibekblog'  # rvibekghost
-GOOGLE_ANALYTICS = "UA-177774-1"
+GOOGLE_ANALYTICS = "G-L604VWR6YF"
 
 
 TIMEZONE = 'Europe/Copenhagen'

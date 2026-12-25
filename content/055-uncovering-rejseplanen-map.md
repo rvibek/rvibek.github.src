@@ -3,7 +3,7 @@ Slug: reverse-engineering-rejseplanen
 Date: 2026-01-31 20:51
 Modified: 2026-01-31 20:51
 Category: Blog
-Tags: denmark, rejseplanen, python, real-time, transit, ai, data-visualisation
+Tags: denmark, rejseplanen, python, real-time, transit, ai, data-visualization
 Author: Vibek Raj Maurya
 Summary: What powers the live map of trains, metros and buses in Denmark? I took apart the requests behind Rejseplanen, decoded its transport codes, and combined three different APIs into a small tracker that follows a train from station to station.
 
@@ -11,7 +11,7 @@ I have always been fascinated by the real-time visualisations on [rejseplanen.dk
 
 I wanted to delve in and see what is going on behind this app - and understand how the live map in [rejseplanen.dk](https://www.rejseplanen.dk/) worked.
 
-The project also served as a perfect opportunity to experiment with what the community calls "vibe coding" - using AI (specifically the [kimi k2.5](https://www.kimi.com/ai-models/kimi-k2-5) model in [Opencode](https://opencode.ai/). The goal was not just to build a tracker, but to understand the architecture of a complex, real-time transit system.
+The project also served as a perfect opportunity to experiment with what the community calls "vibe coding" - using AI (specifically the [kimi k2.5](https://www.kimi.com/ai-models/kimi-k2-5) model in [Opencode](https://opencode.ai/)). The goal was not just to build a tracker, but to understand the architecture of a complex, real-time transit system.
 
 ## The Discovery
 
@@ -22,10 +22,11 @@ parameters.
 The breakthrough came when I realized the API returns nested arrays, not flat
 JSON. A vehicle entry looks like this:
 
-    [" B", 12458213, 55664685, "84/49616/18/19/86", "31", 16, "1", "Buddinge
-    St.", [...], ...]
+    [" B", 12458213, 55664685, "84/49616/18/19/86",
+     "31", 16, "1", "Buddinge St.", [...], ...]
 
 Each index has meaning:
+
 - Index 0: Line identifier
 - Index 1-2: X/Y coordinates in a projected coordinate system
 - Index 3: Unique vehicle ID
@@ -37,6 +38,7 @@ Each index has meaning:
 The real detective work began with the cats parameter. Through a combination of analyzing the web app HTML source code, cross-referencing with live API data, and systematic testing of different category codes, I mapped out the entire transport ecosystem.
 
 Some key discoveries:
+
 - 016 = S-train
 - 034 = Metro alternative code
 - 070 = Letbane alternative code
@@ -55,9 +57,10 @@ So it was time for more digging
 
 **Route Geometry API**: The game-changer. By querying with a specific train_id, this returns the complete route path as ~300 coordinate points, plus station indices showing where each station sits on that path.
 
-<img src="https://res.cloudinary.com/rvibek-com-np/image/upload/v1769889482/reverse_rejseplanen_q8p2zq.png" height="500" />
+<img src="https://res.cloudinary.com/rvibek-com-np/image/upload/v1769889482/reverse_rejseplanen_q8p2zq.png" alt="Terminal output of the tracker, listing two trains with their route progress and stations" />
 
-And, the next steps
+And, the next steps:
+
 1. Fetch all stations in Copenhagen area and build coordinate-to-name lookup
 2. Fetch all vehicles to get real-time positions and IDs
 3. For each vehicle, fetch its complete route geometry
