@@ -13,6 +13,4 @@ Here is a basic data visualization of foreigners in Denmark as of 2013 Quarter 1
 <p class="embed-gone">You are here. The map isn't. The service that hosted it has shut down.</p>
 
 
-[View without sidebar](http://www.rvibek.com.np/migrants-in-denmark-2013-q1/)
-
 

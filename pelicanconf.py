@@ -12,7 +12,13 @@ BIO = "Data analyst & AI enthusiast currently based in Copenhagen. Previously li
 
 PATH = 'content'
 THEME = 'themes/hyde'
-STATIC_PATHS = ['images', 'static']
+STATIC_PATHS = ['images', 'static', 'extra/robots.txt']
+
+# Generated from the post list on every build, for search engines and LLMs
+DIRECT_TEMPLATES = ['index', 'tags', 'categories', 'authors', 'archives', 'sitemap', 'llms']
+SITEMAP_SAVE_AS = 'sitemap.xml'
+LLMS_SAVE_AS = 'llms.txt'
+
 # Allow .html files inside STATIC_PATHS (self-contained interactive stories)
 # to be copied as-is instead of being parsed as articles.
 STATIC_EXCLUDE_SOURCES = False

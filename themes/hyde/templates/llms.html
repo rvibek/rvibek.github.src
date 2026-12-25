@@ -1,0 +1,12 @@
+# {{ SITENAME }}
+
+> Personal blog of {{ AUTHOR }}. {{ BIO }}
+
+- [About]({{ SITEURL }}/authors.html)
+- [Atom feed]({{ SITEURL }}/{{ FEED_ALL_ATOM }})
+
+## Posts
+
+{% for article in articles %}
+- [{{ article.title|striptags }}]({{ SITEURL }}/{{ article.url }}): {{ article.summary|striptags }} ({{ article.date.strftime('%Y-%m-%d') }})
+{% endfor %}

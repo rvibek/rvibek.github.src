@@ -93,5 +93,5 @@ for d in data.by_class('row1'):
 
 [IPython Notebook](https://wakari.io/sharing/bundle/rvibek/NEPSE_extract_INDEX" target="_blank) in [Wakari](http://www.wakari.io" target="_blank)
 
-Here's my earlier attempt to reproduce the [NEPSE Daily Share Price](http://www.rvibek.com.np/nepse-price-table-reproduced-page/)
+Here's my earlier attempt to reproduce the NEPSE Daily Share Price
 
