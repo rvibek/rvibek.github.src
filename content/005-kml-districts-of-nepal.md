@@ -6,7 +6,7 @@ Category: Blog
 Author: Vibek Raj Maurya
 Email:  rvibek@gmail.com
 Lang: 
-Summary: The file basically overlays on top GoogleEarth and GoogleMap and it has very basic attributes as described in the schema below.
+Summary: A weekend experiment with open-source mapping tools turned into something others can use: a downloadable KML file with the district boundaries of Nepal, ready to open in Google Earth or Google Maps, along with a short look at its schema.
 
 Since past few weeks I had been watching videos on extending [GoogleEarth](http://earth.google.com/" target="_blank) and KML at [Google Developer Youtube Channel](http://www.youtube.com/user/GoogleDeveloperDay). This weekend I finally manage to practice with [QuatumGIS](http://www.qgis.org/) and [MapWindow GIS](http://www.mapwindow.org/). 
 

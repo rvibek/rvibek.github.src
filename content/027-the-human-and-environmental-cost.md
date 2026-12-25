@@ -6,7 +6,7 @@ Tags: ghana, e-waste, environment, interview, photography
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Agbogbloshie is a wasteland of smoke and rubble nicknamed “Sodom and Gomorrah” by the locals. Plastic parts, wires, and pieces of metal and glass lie strewn across the terrain
+Summary: An online feature about Agbogbloshie, the electronic waste dump in Accra, Ghana, illustrated with my photographs. It looks at the men and boys who search through broken electronics for scrap to sell, and at the pollution they work in.
 
 ![Screen Shot 2014-03-15 at 12.26.41 PM](https://res.cloudinary.com/rvibek-com-np/image/upload/v1432022328/Screen_Shot_2015-05-19_at_10.58.01_AM_njojqh.png)
 

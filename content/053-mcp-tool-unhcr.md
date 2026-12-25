@@ -5,7 +5,7 @@ Modified: 2025-04-05 15:00
 Category: Blog
 Tags: python, ai, api, humanitarian, open-data, tooling
 Author: Vibek Raj Maurya
-Summary: I built mcp_tool to experiment with MCP—Model Context Protocol using UNHCR’s Refugee Population Statistics, got it running with a little help from Manus.
+Summary: My first attempt at giving AI assistants direct access to real humanitarian data. I built a small server that answers questions using UNHCR's refugee statistics, with an AI agent doing much of the coding, and several failed deployments.
 
 Lately I’ve been hearing a lot of buzz around <a href="https://modelcontextprotocol.io/docs/concepts/tools" target="_blank"><strong>MCP—Model Context Protocol</strong></a> — and, I had to check it out. A few videos, some docs later, I was in deep.
 

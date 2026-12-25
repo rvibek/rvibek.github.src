@@ -6,7 +6,7 @@ Tags: volunteering, gis, nepal, crisis-mapping, humanitarian
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: I worked as a UNV Online Volunteer/Online Coordinator for Standby Task Force during Nepal Earthquake Deployment (April 25, 2015 - May 6, 2015) for crisis mapping
+Summary: When the 2015 earthquake struck Nepal, I was thousands of kilometres away in Somaliland and wanted to help. I joined a team of online volunteers mapping the crisis for relief agencies, and the UN Volunteers programme later told our story.
 
 I worked as a UNV Online Volunteer/Online Coordinator for Standby Task Force during Nepal Earthquake Deployment (April 25, 2015 - May 6, 2015) for crisis mapping when the 7.9 magnitude earthquake hit Nepal on 25 April 2015. 
 

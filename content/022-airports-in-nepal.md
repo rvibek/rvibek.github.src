@@ -6,7 +6,7 @@ Tags: nepal, gis, open-data, aviation, data-visualization
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: After a brief hiatus, I am back again. I had download airport dataset from [ICIMOD
+Summary: The airport data I downloaded for Nepal turned out to be messy, with misplaced points and cluttered attributes. So I rebuilt the map, using coordinates from Wikipedia and other sources, and linked every airport to its aviation safety page.
 
 After a brief hiatus, I am back again.
 

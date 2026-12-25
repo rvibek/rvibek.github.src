@@ -6,7 +6,7 @@ Category: Blog
 Author: Vibek Raj Maurya
 Email:  rvibek@gmail.com
 Lang: 
-Summary: I stumbled upon [KML2SVG](http://kml2svg.free.fr/). It seems that the engine cannot handle large files but it does neat job with smaller files.
+Summary: Nepal's national parks and conservation areas, redrawn as a map you can download in both KML and SVG formats. Includes a quick note on converting between the two with a free online tool, and where that tool begins to struggle with size.
 
 Thought like brushing up map of protected areas in Nepal downloaded from [ICIMOD](http://biodiversityofnepal.icimod.org/Species_List/tree_Function.asp).
 

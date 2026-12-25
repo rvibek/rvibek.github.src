@@ -6,7 +6,7 @@ Tags: nepal, media, kodi, web-scraping, streaming
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: In 2013, I had created *Nepal TV* channel feed in Navi-X to watch [Nepal Television](http://ntv.org.np" target="_blank"), [BBC Sajha Sawal](https://www.youtube.com/user/bbcsajhasawal" target="_blank") and some more nepali news feeds.  
+Summary: An automated playlist that keeps Nepali news clips up to date on a home media centre. A short Python script collects the latest videos every hour and writes them in a format Navi-X can read. The code and a sample of the output are included.
 
 Here's my python script that populates Nepali news brief videos into [NaviX](https://code.google.com/p/navi-x/" target="_blank") in [XMBC/Kodi](http://kodi.tv" target="_blank"). In 2013, I had created *Nepal TV* channel feed in Navi-X to watch [Nepal Television](http://ntv.org.np" target="_blank"), [BBC Sajha Sawal](https://www.youtube.com/user/bbcsajhasawal" target="_blank") and some more nepali news feeds.  
 

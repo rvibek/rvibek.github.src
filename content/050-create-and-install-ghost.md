@@ -6,7 +6,7 @@ Tags: blogging, ghost, hosting, tutorial, tooling
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: en
-Summary: A quick note on setting up Ghost CMS locally and using wget command to generate required resources to host it in Github. 
+Summary: Can you run Ghost on your own computer and publish the result for free on GitHub Pages? These notes walk through the installation, a fix for a Node.js version problem, and how to export the finished site as plain files ready for upload.
 
 > A quick note on setting up Ghost CMS locally and using wget command to generate required resources to host it in Github. 
 

@@ -5,7 +5,7 @@ Modified: 2017-10-04 16:09:40
 Tags: nepal, python, web-scraping, finance, open-data
 Category: Blog 
 Author: Vibek Raj Maurya 
-Summary: The script uses `POST` method to pass the variable `topTenBased` from the `select` object and then same page loads the data accordingly.
+Summary: How to collect historical index values from the Nepal Stock Exchange when the website hides them behind a form. This walkthrough in Python shows how to send the right request, read the table that comes back, and try an alternative method.
 
 Fiddling with Nepal Stock Exchange site again. The following script extacts data from [Datewise Idices](http://www.nepalstock.com/datanepse/Indices.php" target="_blank) depending upon the value passed - NEPSE, Sensitive, Float, Banking, Hotels indices are extracted.
 

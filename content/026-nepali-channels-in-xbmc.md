@@ -6,7 +6,7 @@ Tags: nepal, media, streaming, kodi, tutorial
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: For those who are interested in watching Nepali and Indian TV Channels in a TV, I recommend [XBMC](http://xbmc.org/" target="_blank") (available on Windows, Linux, Mac, Android, AppleTV etc) and install [Navi-X](http://code.google.com/p/navi-x/" target="_blank") addon.
+Summary: How I turned a Raspberry Pi into a media centre for watching television from home while living abroad. This guide covers the setup, the add-on you need, and how to find the live Nepali channels and playlists that I added to its directory.
 
 I have been outside of Nepal for quite sometime now. For news report and TV program, I logon to [canadanepal.net](http://canadanepal.net" target="_blank") among others to flick through the items. Since I am using raspberry pi as a media center, I thought of porting videos in my telly. 
 

@@ -6,7 +6,7 @@ Tags: nepal, climate, open-data, data-visualization, web-scraping
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: As I watch BBC news report on [COP20](http://www.cop20.pe" target="_blank"), I started searching for the historical climate data in Nepal. I found a couple of sites from where the climate data could be extracted including WorldClim
+Summary: Thirty years of temperatures in Kathmandu, cleaned up and ready to download as a CSV. Two charts show the daily highs, lows and averages, from a hot 36.6 degrees in May 1989 to a freezing -3.5 in January 1978, the extremes of the record.
 
 As I watch BBC news report on [COP20](http://www.cop20.pe" target="_blank"), I started searching for the historical climate data in Nepal. I found a couple of sites from where the climate data could be extracted including WorldClim, but for quick data extraction  [National Climatic Data Center (NCDC)](http://www.ncdc.noaa.gov/" target="_blank") came handy. NCDC has record just for Kathmandu, unfortunately no other places in Nepal.
 

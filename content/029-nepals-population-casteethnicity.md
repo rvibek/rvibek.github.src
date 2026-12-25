@@ -6,7 +6,7 @@ Tags: nepal, open-data, population, data-visualization, tableau
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Trying out Tableau with Nepal Census 2011 data
+Summary: Nepal is home to well over a hundred caste and ethnic groups. This interactive chart, one of my first attempts at using Tableau, takes the 2011 census and lets you explore how the country's population is divided between these communities.
 Trying out Tableau with Nepal Census 2011 data
 
 <iframe height="900" src="https://public.tableausoftware.com/shared/CT2NR8HKX?:display_count=yes" width="100%"></iframe>

@@ -6,7 +6,7 @@ Category: Blog
 Tags: python, matplotlib, gis, nepal, tutorial
 Author: Vibek Raj Maurya
 Lang: EN
-Summary: Matplotlib - I have been using the API for some time but hardly customised it. It was time to roll up the sleeves for yet another tutorial. 
+Summary: A hand-drawn map of South Asia, made entirely in code. After a weekend of video tutorials, I combined two Matplotlib features to plot the region's capitals in the style of the xkcd web comic. The Python script and an SVG are included.
 
 I have been following [santdex's YouTube](https://www.youtube.com/user/sentdex){:target="_blank"} for Python-related series. Although I have been using  [matplotlib](https://matplotlib.org){:target="_blank"} for super quick charting, I had never paid much attention what goes under the hood and barely used customisations. 
 

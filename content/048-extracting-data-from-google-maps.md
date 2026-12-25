@@ -6,7 +6,7 @@ Tags: python, web-scraping, google-maps, api, tooling
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: 
-Summary: Using page_token parameter to recursively fetch Google Maps API result.
+Summary: Google's Places search returns only a few results at a time. This Python walkthrough shows how to follow its page tokens to collect up to 60 for each query, using a hunt for Nepalese restaurants across Europe as the real-life example.
 
 Google Maps API displays 20 results on one page. By using ```page_token``` parameter, it is possible to get more than 20 results.  The API fetches maximum 60 results for a query. The query can be refined should we need more result - run the query on sub-division level instead of country.
 

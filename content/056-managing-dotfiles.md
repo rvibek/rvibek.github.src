@@ -5,7 +5,7 @@ Modified: 2026-05-09 20:20
 Category: Blog
 Tags:  dotfiles, GNU Stow, config management, productivity, ai
 Author: Vibek Raj Maurya
-Summary: This post covers how GNU Stow turned a scattered mess of dotfiles into a clean, Git-tracked system. Stow creates symlinks from your home directory to a single ~/dotfiles folder, letting you enable or disable configs for any app with one command.
+Summary: Keep one set of configuration files in sync across several computers. This practical guide shows how to organise them in a single Git repository, link them into place with GNU Stow, and set up a brand new machine with just a few commands.
 
 
 I used to have config files scattered all over my home directory — .zshrc here, .gitconfig there, random stuff in .config/. No version control, no single source of truth. The real pain hit when I'd tweak something on my MacBook Pro, then have to remember to do the same dance on the Mac Mini and my WSL workstation. Three machines, three copies of the same mess, zero sync. It was a nightmare.

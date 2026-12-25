@@ -12,7 +12,7 @@
 	<meta property="og:description" content="{{ BIO }}" />
 	<meta property="og:title" content="{{ SITENAME }}{% if AUTHOR %} - {{ AUTHOR }}{% endif %}" />
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="{{ SITEURL }}" />
+	<meta property="og:url" content="{{ SITEURL }}/{{ '' if output_file == 'index.html' else output_file }}" />
 	{% endblock %}
 	<meta property="og:image" content="{{PROFILE_IMG_URL}}" />
 	<link rel="icon" type="image/x-icon" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/favicon.ico">
@@ -27,24 +27,30 @@
 
 	<title>{% block title %}{{ SITE_TITLE }}{% endblock title %}</title>
 
+	<!-- Set the colour theme before anything is drawn, to avoid a flash -->
+	<script>
+	(function (root, dark) {
+		function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+		function apply() { root.dataset.theme = saved() || (dark.matches ? 'dark' : 'light'); }
+		apply();
+		dark.addEventListener('change', apply);
+	})(document.documentElement, matchMedia('(prefers-color-scheme: dark)'));
+	</script>
+
 	<!-- CSS -->
-	<link rel="canonical" href="https://rvibek.com.np" />
-	<link href="//fonts.googleapis.com/" rel="dns-prefetch">
-	<link
-		href="//fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic|Abril+Fatface|PT+Sans:400,400italic,700&amp;subset=latin,latin-ext"
-		rel="stylesheet">
+	<link rel="canonical" href="{{ SITEURL }}/{{ '' if output_file == 'index.html' else output_file }}" />
+	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/fonts.css" />
 
 	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/poole.css" />
 	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/hyde.css" />
 	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/syntax.css" />
-	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/style.css" />
+	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/style.css?v=2027b" />
 	{% if FONT_AWESOME_JS %}
 	<script src="{{ FONT_AWESOME_JS }}" crossorigin="anonymous"></script>
 	{% elif FONT_AWESOME_CSS %}
 	<link rel="stylesheet" href="{{ FONT_AWESOME_CSS }}" crossorigin="anonymous">
 	{% else %}
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.1.7/css/fork-awesome.min.css"
-		crossorigin="anonymous">
+	<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/fork-awesome.min.css" />
 	{% endif %}
 	{% if FONT_ACADEMICONS %}
 	<link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">

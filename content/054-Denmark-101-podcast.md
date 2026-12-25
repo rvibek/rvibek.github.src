@@ -5,7 +5,7 @@ Modified: 2025-05-18 19:00
 Category: Blog
 Tags: denmark, ai, podcast, nepal, media, content-creation
 Author: Vibek Raj Maurya
-Summary: The Denmark 101 podcast series is a 10-episode, AI-generated exploration of Danish society in Nepali. Featuring engaging virtual hosts, each 6–7 minute episode blends storytelling with practical insights, offering a concise look into Danish culture, technology, and everyday life.
+Summary: Can AI produce a whole podcast in Nepali? I made ten short episodes about life in Denmark using Gemini for the scripts, NotebookLM for the voices and ChatGPT for the artwork. Here is the full workflow, along with the episodes themselves.
 
 The Denmark 101 podcast is a 10-episode Nepali podcast series that explores Danish society through engaging dialogue between AI  hosts. Each episode is 6–7 minutes long and blends storytelling with practical insight. The entire production was powered using AI tools.
 

@@ -6,7 +6,7 @@ Tags: nepal, python, web-scraping, earthquake, open-data
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: I wrote a python script to reorganise the table containing seismological record from seismonepal.gov.np
+Summary: After the 2015 earthquake, I built a feed of the latest tremors in Nepal. This post shows how to pull a table from a website, translate it into Nepali with Python and save it as JSON, which then powered a live widget on a news site.
 
 Spent the long weekend fiddling with [R](http://cran.r-project.org/" target"=_blank") and [Python](http://python.org" target"=_blank) mainly to pull the data - and then cleaning and reorganising.
 

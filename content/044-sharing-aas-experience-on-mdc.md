@@ -6,7 +6,7 @@ Tags: somaliland, ngo, tutorial, mobile-data, fieldwork
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: On behalf of ActionAid Somaliland, I showed the 'infamous' Mobile Data Collection tool.
+Summary: What happens when an aid organisation starts collecting its data on mobile phones? In this recorded webinar, two colleagues and I share how our Somaliland team adopted the technology, what worked, what did not and the difference it made.
 
 I along with two colleagues in [ActionAid Somaliland](http://actionaid.org/somaliland" target="blank), showcased the 'infamous' Mobile Data Collection tool and presented on how we have adopted the technology, and how it worked (highlighting the successes and challenges) and the impact on the country programme in Somaliland.
 

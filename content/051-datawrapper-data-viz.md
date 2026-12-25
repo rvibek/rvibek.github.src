@@ -6,7 +6,7 @@ Tags: data-visualization, datawrapper, tutorial, tooling, open-data
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: 
-Summary: Initially intended to reporters as a tool for data journalism,  Datawrapper fills a niche with its ability to enrich stories with charts, maps and tables that are interactive, responsive, and embeddable on any website. 
+Summary: A short look at a handy tool for quick, good-looking charts. I cover what you get for free, what the paid plan adds, and how to connect a chart to a file on GitHub so that it updates itself, with two live examples you can explore here.
 
 Initially intended to reporters as a tool for data journalism,  [Datawrapper](https://datawrapper.de) fills a niche with its ability to enrich stories with charts, maps and tables that are interactive, responsive, and embeddable on any website. 
 

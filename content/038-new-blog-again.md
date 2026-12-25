@@ -6,7 +6,7 @@ Tags: blogging, ghost, tooling, migration, hosting
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Changed my site again. I had been using [Wordpress](http://www.wordpress.org" target="_blank") for a long, guess it time for change. I am now switched to [Ghost](http://www.ghost.org" target="_blank"). 
+Summary: Why I left WordPress behind after many years and moved this blog to Ghost. A slow site, a weekend of tinkering and a surprisingly easy import were all it took. Also included: what I like so far, and the features I still need to add back.
 
 Quickie!
 

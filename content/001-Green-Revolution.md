@@ -6,7 +6,7 @@ Tags: nepal, environment, photography, interview, media
 Category: Blog
 Author: Vibek Raj Maurya
 Lang:
-Summary: EnvironmentNEPAL started as a pet project in late 2000. During those days, the team envisaged to develop a portal that would exclusively cover environmental stories from Nepal.
+Summary: A look back at EnvironmentNEPAL, a website devoted entirely to news about the environment in Nepal. In this interview with NepalNet, I talk about how it grew out of a small side project in 2000 and what our team wanted the portal to become.
 
 I was interviewed by [NepalNet](http://nepalnet.net) in regards to [EnvironmentNEPAL](http://goo.gl/iYq3zO) project.
 

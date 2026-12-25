@@ -6,7 +6,7 @@ Tags: ghana, e-waste, photography, exhibition, germany
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: I was extremely happy when [transmediale](http://www.transmediale.de" target="_blank") had approached me to showcase some of work in their exhibition. Unfornately, I couldn't travel to Berlin to see my own work. 
+Summary: My e-waste photographs from Ghana went on show in Berlin as part of the 25th edition of transmediale, a festival where art, culture and technology meet. This post shares how they were presented, along with the profile written for the event.
 
 I was extremely happy when [transmediale](http://www.transmediale.de" target="_blank") had approached me to showcase some of work in their exhibition. Unfornately, I couldn't travel to Berlin to see my own work. 
 

@@ -6,7 +6,7 @@ Tags: linux, ubuntu, desktop, customization, tooling
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: This is my Ubunutu 10.10 on Samsung NC10 facelifted with conky and docky. Wednesday 13, 2010!! Hmm need to fix the script to display month.
+Summary: A snapshot of my Linux desktop in 2010, running on a small Samsung netbook with a customised system monitor and dock. It also looks back on six years of using Ubuntu, starting with Hoary Hedgehog, and the machines that came afterwards.
 
 This is my Ubunutu 10.10 on Samsung NC10 facelifted with conky and docky. Wednesday 13, 2010!! Hmm need to fix the script to display month.
 

@@ -6,7 +6,7 @@ Tags: docker, python, hosting, tooling, devops
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: 
-Summary: Experimenting a multiple of instance of dockers in arubacloud VPS using docker-machine aruba driver
+Summary: Running several containers on a cheap cloud server that costs about one euro a month. These notes cover creating the machine from the command line, starting Jupyter and nginx on it, and getting around a missing administrator password.
 
 I have been using  [arubacloud](https://www.arubacloud.com) VPS for some time now. Price wise, it's cheap and can't complain about the service. The subscription is as low as 1 EUR/month for 1 vCPU, 1 GB RAM, 20 GB SSD Storage and 2 TB/month data transfer.
 

@@ -6,7 +6,7 @@ Tags: nepal, photography, environment, hydropower, media
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Another photo in my Flickr got featured. This time it's in [Guernica](https://www.guernicamag.com/features/shenker_9_15_10/" target="_blank") for an article on hydropower in Nepal. 
+Summary: Who gains and who loses when a poor country sells its rivers for power? Guernica magazine asked that question in a long read by Jack Shenker on Nepal's hydropower boom, and used one of my Flickr photos of a pipeline to illustrate the story.
 
 Another photo in my [Flickr](http://www.flickr.com/photos/rvibek" target="_blank") got featured. This time it's in [Guernica](https://www.guernicamag.com/features/shenker_9_15_10/" target="_blank") for an article on hydropower in Nepal. 
 

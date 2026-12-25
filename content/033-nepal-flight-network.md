@@ -6,7 +6,7 @@ Tags: nepal, data-visualization, aviation, open-data, r-lang
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: I had long planned to fly to Nairobi during the weekend but at the very last moment the agent said the flight was ‘full-booked’
+Summary: A weekend trip that fell through led to a small mapping project: Nepal's domestic air routes, drawn as lines between airports. The post includes the flight and airport data, along with the R script, so you can recreate the map yourself.
 
 It was a lazy weekend here in Hargeisa.  I had long planned to fly to Nairobi during the weekend but at the very last moment the agent said the flight was ‘full-booked’ and they don’t have seats until Monday.
 

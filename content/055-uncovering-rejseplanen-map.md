@@ -5,7 +5,7 @@ Modified: 2026-01-31 20:51
 Category: Blog
 Tags: denmark, rejseplanen, python, real-time, transit, ai, data-visualisation
 Author: Vibek Raj Maurya
-Summary: Reverse engineering [Rejseplanen.dk](https://www.rejseplanen.dk/)'s real-time transit API to understand how trains, metros, and buses move around Copenhagen. Discovered three key APIs, mapped transport codes, and built a system to track route progress using AI-assisted "vibe coding" with the [kimi](https://www.kimi.com/ai-models/kimi-k2-5) k2.5 model.
+Summary: What powers the live map of trains, metros and buses in Denmark? I took apart the requests behind Rejseplanen, decoded its transport codes, and combined three different APIs into a small tracker that follows a train from station to station.
 
 I have always been fascinated by the real-time visualisations on [rejseplanen.dk](https://www.rejseplanen.dk/). It is really cool to watch trains, metros and buses move around Copenhagen in realtime.
 

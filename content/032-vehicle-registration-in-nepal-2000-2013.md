@@ -6,7 +6,7 @@ Tags: nepal, data-visualization, open-data, tableau, transport
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Downloaded vehicle registration data from [OpenNepal](http://data.opennepal.net/content/total-number-registered-vehicle-2013). And, created easy peasy lemon-squeezy Dataviz using Tableau.
+Summary: How fast did Nepal's roads fill up? This interactive Tableau dashboard explores the number of vehicles registered between 2000 and 2013, based on open data, with a separate link to use in case the embedded version does not load for you.
 
 I downloaded vehicle registration data from [OpenNepal](http://data.opennepal.net/content/total-number-registered-vehicle-2013). And, created easy peasy lemon-squeezy Dataviz using Tableau.
 

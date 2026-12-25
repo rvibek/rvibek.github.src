@@ -5,7 +5,7 @@ Tags: nepal, python, air-quality, data-visualization, open-data
 Category: Blog
 Author: 
 Lang: EN
-Summary: The sheet maintained by Drishti provides just a snapshot of past 24 hours data. I wish they had shared more detail data or perhaps API.
+Summary: Kathmandu's low-cost air sensors only ever show their latest readings, so I built a Python scraper that collects and keeps them. The result is a growing CSV file on the valley's pollution, with a chart of roughly the first month.
 
 I ran across a couple posts on [Drishti Kathmandu](https://www.facebook.com/groups/drishtiKathmandu/" target="_blank") recently. I was excited to read, as some tweets indicated, Drishti Kathmandu had installed low-cost pollution monitoring stations in various spots in the valley and would be sharing real-time air quality monitoring data. 
 

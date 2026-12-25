@@ -6,7 +6,7 @@ Category: Blog
 Author: Vibek Raj Maurya
 Email:  rvibek@gmail.com
 Lang: 
-Summary: A North-South Dialogue “Sustainable Development and Global Justice”, International Conference, Berlin, April 27–29, 2009
+Summary: One of my photographs from Ghana was printed in a German dossier on sustainability. It shows a tangle of discarded cables and electronics in Accra, set beside a shopping mall in Germany to show both ends of the same story about waste.
 
 E-waste photo featured in [Brot Fuer Die Welt](http://www.brot-fuer-die-welt.de/) Dossier in 2009 – A North-South Dialogue “Sustainable Development and Global Justice”, International Conference, Berlin, April 27–29, 2009
 

@@ -6,7 +6,7 @@ Tags: somaliland, data-visualization, open-data, water, gis
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: This is a quick data visualisation of water resources in Somaliland based on data provided by [SWALIM](http://www.faoswalim.org/" target="_blank"). The data was collected over the 6 years.
+Summary: Finding water is a daily challenge in much of Somaliland. This interactive dashboard maps where the known sources are and how they are spread across the regions, using six years of records gathered by the water and land project SWALIM.
 
 This is a quick data visualisation of water resources in Somaliland based on data provided by [SWALIM](http://www.faoswalim.org/" target="_blank"). The data was collected over the 6 years. 
 

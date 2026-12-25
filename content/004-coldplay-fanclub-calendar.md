@@ -6,7 +6,7 @@ Category: Blog
 Author: Vibek Raj Maurya
 Email:  rvibek@gmail.com
 Lang: 
-Summary: Calendar by ColdplayZone Italy featuring the photo of Coldplay which I took in Roskilde Festival 2009.
+Summary: A concert photo I shot from the crowd at Roskilde ended up in a fan-made Coldplay calendar for 2010. The festival also picked it as one of its best audience photos of the year. You can see the picture here and download the full calendar.
 
 Calendar by [ColdplayZone Italy](http://www.coldplayzone.it/) featuring the photo of Coldplay which I took in Roskilde Festival 2009.
 

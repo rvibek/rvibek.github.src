@@ -6,7 +6,7 @@ Tags: nepal, python, air-quality, data-visualization, matplotlib
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: 
-Summary: Using page_token parameter to recursively fetch Google Maps API result.
+Summary: A year of air pollution readings from four spots in Kathmandu, drawn as if sketched by hand. The charts compare weekly and monthly averages at each station, and the short Python script shows how to give any plot the same comic-style look.
 
 The `plt.xkcd()` function can convert any matplotlib plot into XKCD style. Trying it with [Kathmandu air quality data](https://github.com/rvibek/drishti) collected over a year.
 

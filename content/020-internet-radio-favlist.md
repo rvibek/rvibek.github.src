@@ -6,7 +6,7 @@ Tags: music, media, radio, streaming, playlist
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: My favorite internet radio playlist
+Summary: What I listen to and what I listen on: rock and indie stations, the players I use on Ubuntu, Windows, Android and Mac, and a few standalone radios I was tempted to buy. The full station list is included as an XML file you can reuse.
 
 My favorite internet radio playlist in [XML](https://docs.google.com/leaf?id=0B8IiFn2ckr59Yjk0YThlZDQtYjEwZC00MjY3LTk1ZTctMjc5MWYzM2ExNTJi&sort=name&layout=list&num=50" target="_blank").
 

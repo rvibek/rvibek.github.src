@@ -6,7 +6,7 @@ Category: Blog
 Author: Vibek Raj Maurya
 Email:  rvibek@gmail.com
 Lang: 
-Summary: Refined version of interactive[SVG file (104KB) ](http://docs.google.com/leaf?id=0B8IiFn2ckr59MzNiY2Q0OTUtZGYwYi00OGUxLTgxYzItNDkyNGE2MDVmNmEw&sort=name&layout=list&num=50)on protected areas in Nepal with clickable hotspots.
+Summary: The second version of my interactive map of Nepal's parks and reserves. It now has 16 labelled hotspots you can click, tidied up in Inkscape, though I am still searching for a simpler way to embed this kind of graphic in a Blogspot page.
 
 Here is a refined version of [SVG file (104KB) ](http://docs.google.com/leaf?id=0B8IiFn2ckr59MzNiY2Q0OTUtZGYwYi00OGUxLTgxYzItNDkyNGE2MDVmNmEw&sort=name&layout=list&num=50)on protected areas in Nepal. The file has 16 clickable hotspots and labelled with respective area name. [Inkscape ](http://www.inkscape.org/index.php?lang=en&css=css/base.css)came handy to fine tune the image.
 

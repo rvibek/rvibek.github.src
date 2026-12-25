@@ -4,7 +4,7 @@ Category: Blog
 Tags: nepal, photography, award, nature, wildlife
 Slug: nature-thru
 Email:  rvibek@gmail.com
-Summary: Judges for this competition were Mani Lama, Nripa Dhoj Khadka, Pradeep Shakya and Raj Bhai Suwal.Winners of this competition were Mr. Vibek Raj Maurya (Grand prize winner)
+Summary: My portrait of a rhino won the Grand Prize at Nature Through Lens 3, a wildlife photo contest for amateurs in Nepal. The 2007 exhibition showed 300 pictures by over 100 people, and the title of mine was borrowed from a Stereophonics song.
 
 Being awarded *Grand Prize Nature Through Lens 3 (2007)*
 

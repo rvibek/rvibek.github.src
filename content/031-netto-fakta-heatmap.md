@@ -6,7 +6,7 @@ Tags: denmark, gis, data-visualization, heatmap, retail
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: The following heatmap is produced by populating 800+ Netto and Fakta (probably the two most popular and ‘ubiquitous’ supermarket chains in Denmark).
+Summary: Can discount supermarkets tell you where people live? I plotted the locations of more than 800 Danish stores from two well-known chains as a heatmap, and used it as a playful stand-in for population density across the whole country.
 
 If the number of supermarket outlets and it’s location defined the population in Denmark then this is how population density would look. The following heatmap is produced by populating 800+ Netto and Fakta (probably the two most popular and ‘ubiquitous’ supermarket chains in Denmark).  
   

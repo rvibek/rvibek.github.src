@@ -6,7 +6,7 @@ Tags: design, branding, personal, logo, creative
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: Reworked my logo. The mouse just had a facelift.
+Summary: A before-and-after look at the little mouse that has become the face of this website. The 2013 and 2015 versions of the drawing are shown one after the other, so you can compare the two and see for yourself what changed in the redesign.
 
 Reworked my logo. The mouse just had a facelift.
 

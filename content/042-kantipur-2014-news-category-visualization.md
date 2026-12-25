@@ -6,7 +6,7 @@ Tags: nepal, data-visualization, media, tableau, open-data
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: For this visualisation I have used the titles published from January 1, 2014 to December 31, 2014 under different sections in Kantipur portal.
+Summary: What did the Nepali daily Kantipur write about in 2014? I collected a full year of headlines from its website and charted them by section to compare how much space each one got. It is a first look, as the data still needs more cleaning.
 
 Scraped almost 150,000 rows of data from [kantipur.ekantipur.com](http://kantipur.ekantipur.com/" target="blank) during the weekend. 
 

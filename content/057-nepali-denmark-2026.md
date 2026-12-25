@@ -5,7 +5,7 @@ Modified: 2026-11-09 10:00
 Tags: nepal, denmark, immigration, data-visualization, open-data, statistics-denmark
 Category: Blog
 Author: Vibek Raj Maurya
-Summary: Denmark's Nepali community reached 15,408 people by mid-2026, more than thirteen times its 2008 size, after a record-breaking 2025. The growth has shifted from Copenhagen to its western suburbs, and a Danish-born second generation now numbers 1,657.
+Summary: Denmark's Nepali community is now thirteen times larger than it was in 2008. New figures show record arrivals in 2025, fast growth in the suburbs west of Copenhagen, and a Danish-born second generation that already numbers 1,657 people.
 
 Last year I tried to tell the story of the Nepali community in Denmark with a handful of tables from [Statistics Denmark](https://www.statbank.dk/){:target="_blank"}. The headline then was 12,444 people in early 2025, up from barely a thousand in 2008.
 

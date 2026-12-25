@@ -6,7 +6,7 @@ Tags: nepal, denmark, immigration, data-visualization, datawrapper, open-data
 Category: Blog
 Author: Vibek Raj Maurya
 Lang: 
-Summary: Denmark’s Nepalese community has surged tenfold since 2008, fueled by education-driven migration and post-pandemic rebounds. The Nepalese diaspora now exceeding 12,000 reflects Denmark’s appeal as a hub for opportunity, education, and integration.
+Summary: How a community of about 1,200 people grew to more than 12,000 in under two decades. Using official Danish statistics up to early 2025, this post looks at who came, when they arrived, why the numbers jumped, and where most of them now live.
 
 **Update, November 2026:** this post uses data up to early 2025. The community has since passed 15,400 people, and the analysis has been rebuilt with an interactive map, age pyramid and permit flows — see [Nepali Denmark in 2026](https://rvibek.com.np/nepali-denmark-2026.html). The figures below are left as originally published.
 

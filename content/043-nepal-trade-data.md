@@ -6,7 +6,7 @@ Tags: nepal, data-visualization, open-data, tableau, trade
 Category: Blog 
 Author: Vibek Raj Maurya 
 Lang: EN
-Summary: The Trade and Export Promotion Centre (TEPC), Nepal’s national trade promotion body, focuses on enhancing foreign trade and exports. I sourced raw trade data from TEPC for 2009–2014, cleaned it using OpenRefine, MS Excel, and visualized it with Tableau.
+Summary: Five years of Nepal's foreign trade in one interactive dashboard. It uses official records from 2009 to 2014, supplied by the country's trade promotion centre, which I cleaned up with OpenRefine and Excel before visualising them in Tableau.
 
 The Government of Nepal has established [Trade and Export Promotion Centre (TEPC)](http://www.tepc.gov.np" target="blank), a national trade promotion organization of the country, as a focal point, with the objective of promoting foreign trade in general and export trade in particular of the country.
 
